@@ -1,0 +1,3580 @@
+{
+ "stand": "1. Dezember 2026",
+ "abgerufen": "2026-12-01T14:39+01:00",
+ "teams": [
+  {
+   "slug": "herren-i",
+   "name": "Herren I",
+   "bereich": "Herren",
+   "kennung": "fc-langengeisling-m1",
+   "ligaSlug": "bezirksliga-oberbayern-ost",
+   "liga": "Bezirksliga Oberbayern Ost",
+   "tabelle": [
+    {
+     "platz": 1,
+     "verein": "TSV Ampfing",
+     "sp": 17,
+     "s": 13,
+     "u": 2,
+     "n": 2,
+     "tore": "27:6",
+     "diff": 21,
+     "pkt": 41,
+     "zone": "up1"
+    },
+    {
+     "platz": 2,
+     "verein": "FC Töging",
+     "sp": 16,
+     "s": 12,
+     "u": 3,
+     "n": 1,
+     "tore": "34:10",
+     "diff": 24,
+     "pkt": 39,
+     "zone": "up2"
+    },
+    {
+     "platz": 3,
+     "verein": "TSV Dorfen",
+     "sp": 17,
+     "s": 11,
+     "u": 3,
+     "n": 3,
+     "tore": "37:30",
+     "diff": 7,
+     "pkt": 36,
+     "zone": ""
+    },
+    {
+     "platz": 4,
+     "verein": "SV Reichertsheim",
+     "sp": 16,
+     "s": 8,
+     "u": 2,
+     "n": 6,
+     "tore": "28:21",
+     "diff": 7,
+     "pkt": 26,
+     "zone": ""
+    },
+    {
+     "platz": 5,
+     "verein": "TuS Holzkirchen",
+     "sp": 17,
+     "s": 7,
+     "u": 4,
+     "n": 6,
+     "tore": "33:31",
+     "diff": 2,
+     "pkt": 25,
+     "zone": ""
+    },
+    {
+     "platz": 6,
+     "verein": "SV Walpertskirchen",
+     "sp": 17,
+     "s": 7,
+     "u": 4,
+     "n": 6,
+     "tore": "28:32",
+     "diff": -4,
+     "pkt": 25,
+     "zone": ""
+    },
+    {
+     "platz": 7,
+     "verein": "Peterskirchen",
+     "sp": 17,
+     "s": 7,
+     "u": 3,
+     "n": 7,
+     "tore": "28:20",
+     "diff": 8,
+     "pkt": 24,
+     "zone": ""
+    },
+    {
+     "platz": 8,
+     "verein": "FC Langengeisling",
+     "sp": 17,
+     "s": 7,
+     "u": 2,
+     "n": 8,
+     "tore": "24:25",
+     "diff": -1,
+     "pkt": 23,
+     "zone": ""
+    },
+    {
+     "platz": 9,
+     "verein": "TuS Prien am Chiemsee",
+     "sp": 16,
+     "s": 6,
+     "u": 4,
+     "n": 6,
+     "tore": "29:26",
+     "diff": 3,
+     "pkt": 22,
+     "zone": ""
+    },
+    {
+     "platz": 10,
+     "verein": "SV Aschau am Inn",
+     "sp": 17,
+     "s": 6,
+     "u": 4,
+     "n": 7,
+     "tore": "24:24",
+     "diff": 0,
+     "pkt": 22,
+     "zone": ""
+    },
+    {
+     "platz": 11,
+     "verein": "SV Bruckmühl",
+     "sp": 17,
+     "s": 5,
+     "u": 4,
+     "n": 8,
+     "tore": "21:29",
+     "diff": -8,
+     "pkt": 19,
+     "zone": ""
+    },
+    {
+     "platz": 12,
+     "verein": "SB DJK Rosenheim",
+     "sp": 16,
+     "s": 5,
+     "u": 2,
+     "n": 9,
+     "tore": "21:32",
+     "diff": -11,
+     "pkt": 17,
+     "zone": "down1"
+    },
+    {
+     "platz": 13,
+     "verein": "TSV Zorneding",
+     "sp": 17,
+     "s": 4,
+     "u": 2,
+     "n": 11,
+     "tore": "18:26",
+     "diff": -8,
+     "pkt": 14,
+     "zone": "down1"
+    },
+    {
+     "platz": 14,
+     "verein": "SV Miesbach",
+     "sp": 17,
+     "s": 3,
+     "u": 4,
+     "n": 10,
+     "tore": "17:33",
+     "diff": -16,
+     "pkt": 13,
+     "zone": "down1"
+    },
+    {
+     "platz": 15,
+     "verein": "TuS Raubling",
+     "sp": 16,
+     "s": 1,
+     "u": 3,
+     "n": 12,
+     "tore": "16:40",
+     "diff": -24,
+     "pkt": 6,
+     "zone": "down2"
+    }
+   ],
+   "eigen": {
+    "platz": 8,
+    "verein": "FC Langengeisling",
+    "sp": 17,
+    "s": 7,
+    "u": 2,
+    "n": 8,
+    "tore": "24:25",
+    "diff": -1,
+    "pkt": 23,
+    "zone": ""
+   },
+   "spiele": [
+    {
+     "kommend": false,
+     "abgesagt": true,
+     "fupaId": "14879291",
+     "datum": "2026-06-27T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Velden-Eberspoint",
+     "heimspiel": true,
+     "gegner": "FC Velden-Eberspoint",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14899088",
+     "datum": "2026-06-30T19:00:00+02:00",
+     "heim": "SpVgg Landshut",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Landshut",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14879300",
+     "datum": "2026-07-03T19:30:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "Peterskirchen",
+     "heimspiel": true,
+     "gegner": "Peterskirchen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "1:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15011914",
+     "datum": "2026-07-10T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Phönix München",
+     "heimspiel": true,
+     "gegner": "FC Phönix München",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "4:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14879302",
+     "datum": "2026-07-17T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FSV Harthof München",
+     "heimspiel": true,
+     "gegner": "FSV Harthof München",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "4:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086059",
+     "datum": "2026-07-26T16:30:00+02:00",
+     "heim": "TSV Zorneding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Zorneding",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086063",
+     "datum": "2026-08-01T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TuS Raubling",
+     "heimspiel": true,
+     "gegner": "TuS Raubling",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086071",
+     "datum": "2026-08-07T19:00:00+02:00",
+     "heim": "SV Aschau am Inn",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Aschau am Inn",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086077",
+     "datum": "2026-08-15T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "Peterskirchen",
+     "heimspiel": true,
+     "gegner": "Peterskirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086090",
+     "datum": "2026-08-22T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TuS Holzkirchen",
+     "heimspiel": true,
+     "gegner": "TuS Holzkirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "2:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086102",
+     "datum": "2026-08-28T18:15:00+02:00",
+     "heim": "TSV Dorfen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Dorfen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "3:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086105",
+     "datum": "2026-09-05T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SB DJK Rosenheim",
+     "heimspiel": true,
+     "gegner": "SB DJK Rosenheim",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086114",
+     "datum": "2026-09-12T16:00:00+02:00",
+     "heim": "TuS Prien am Chiemsee",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TuS Prien am Chiemsee",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "4:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086119",
+     "datum": "2026-09-19T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Reichertsheim",
+     "heimspiel": true,
+     "gegner": "SV Reichertsheim",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "0:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086126",
+     "datum": "2026-09-26T14:00:00+02:00",
+     "heim": "SV Bruckmühl",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Bruckmühl",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086134",
+     "datum": "2026-10-03T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Walpertskirchen",
+     "heimspiel": true,
+     "gegner": "SV Walpertskirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "2:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086140",
+     "datum": "2026-10-10T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Töging",
+     "heimspiel": true,
+     "gegner": "FC Töging",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086153",
+     "datum": "2026-10-17T15:00:00+02:00",
+     "heim": "TSV Ampfing",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Ampfing",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086155",
+     "datum": "2026-10-24T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Miesbach",
+     "heimspiel": true,
+     "gegner": "SV Miesbach",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "4:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086165",
+     "datum": "2026-10-31T14:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Zorneding",
+     "heimspiel": true,
+     "gegner": "TSV Zorneding",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "0:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086169",
+     "datum": "2026-11-07T14:00:00+01:00",
+     "heim": "TuS Raubling",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TuS Raubling",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "0:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15086177",
+     "datum": "2026-11-14T14:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Aschau am Inn",
+     "heimspiel": true,
+     "gegner": "SV Aschau am Inn",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550846",
+     "datum": "2027-01-30T11:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Aschheim",
+     "heimspiel": true,
+     "gegner": "FC Aschheim",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550847",
+     "datum": "2027-02-06T13:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "VfB Hallbergmoos-Goldach",
+     "heimspiel": true,
+     "gegner": "VfB Hallbergmoos-Goldach",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550848",
+     "datum": "2027-02-13T14:00:00+01:00",
+     "heim": "SV Planegg-Krailling",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Planegg-Krailling",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550849",
+     "datum": "2027-02-20T14:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SC Eintracht Freising",
+     "heimspiel": true,
+     "gegner": "SC Eintracht Freising",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550850",
+     "datum": "2027-02-27T13:00:00+01:00",
+     "heim": "TSV Ebersberg",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Ebersberg",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086260",
+     "datum": "2027-03-06T14:00:00+01:00",
+     "heim": "SV Miesbach",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Miesbach",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086183",
+     "datum": "2027-03-13T15:15:00+01:00",
+     "heim": "Peterskirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "Peterskirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086196",
+     "datum": "2027-03-27T14:00:00+01:00",
+     "heim": "TuS Holzkirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TuS Holzkirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086208",
+     "datum": "2027-04-03T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Dorfen",
+     "heimspiel": true,
+     "gegner": "TSV Dorfen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086211",
+     "datum": "2027-04-10T14:00:00+02:00",
+     "heim": "SB DJK Rosenheim",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SB DJK Rosenheim",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086220",
+     "datum": "2027-04-17T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TuS Prien am Chiemsee",
+     "heimspiel": true,
+     "gegner": "TuS Prien am Chiemsee",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086225",
+     "datum": "2027-04-25T14:00:00+02:00",
+     "heim": "SV Reichertsheim",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Reichertsheim",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086232",
+     "datum": "2027-05-01T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Bruckmühl",
+     "heimspiel": true,
+     "gegner": "SV Bruckmühl",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086239",
+     "datum": "2027-05-09T15:00:00+02:00",
+     "heim": "SV Walpertskirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Walpertskirchen",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086245",
+     "datum": "2027-05-15T14:00:00+02:00",
+     "heim": "FC Töging",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Töging",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15086258",
+     "datum": "2027-05-22T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Ampfing",
+     "heimspiel": true,
+     "gegner": "TSV Ampfing",
+     "wettbewerb": "Bezirksliga Oberbayern Ost",
+     "ergebnis": "",
+     "gespielt": false
+    }
+   ],
+   "kader": [
+    {
+     "nr": 12,
+     "name": "Mattia Diano",
+     "position": "Tor",
+     "einsaetze": 1
+    },
+    {
+     "nr": 1,
+     "name": "Michael Hierl",
+     "position": "Tor",
+     "einsaetze": 16
+    },
+    {
+     "nr": 18,
+     "name": "Paul Bucher",
+     "position": "Abwehr",
+     "einsaetze": 16
+    },
+    {
+     "nr": 13,
+     "name": "Maximilian Hintermaier",
+     "position": "Abwehr",
+     "einsaetze": 14
+    },
+    {
+     "nr": 10,
+     "name": "Maximilian Maier",
+     "position": "Abwehr",
+     "einsaetze": 17
+    },
+    {
+     "nr": 45,
+     "name": "Samuel Ofori",
+     "position": "Abwehr",
+     "einsaetze": 11
+    },
+    {
+     "nr": "",
+     "name": "Benedikt Schießl",
+     "position": "Abwehr",
+     "einsaetze": 2
+    },
+    {
+     "nr": 2,
+     "name": "Lucas Seeholzer",
+     "position": "Abwehr",
+     "einsaetze": 11
+    },
+    {
+     "nr": 5,
+     "name": "Kilian Stenzel",
+     "position": "Abwehr",
+     "einsaetze": 2
+    },
+    {
+     "nr": 42,
+     "name": "Severin Stenzel",
+     "position": "Abwehr",
+     "einsaetze": 1
+    },
+    {
+     "nr": 39,
+     "name": "Jermaine Wilson",
+     "position": "Abwehr",
+     "einsaetze": 1
+    },
+    {
+     "nr": 32,
+     "name": "Valentin Bachmeier",
+     "position": "Mittelfeld",
+     "einsaetze": 14
+    },
+    {
+     "nr": 33,
+     "name": "Hannes Dornauer",
+     "position": "Mittelfeld",
+     "einsaetze": 8
+    },
+    {
+     "nr": "",
+     "name": "Thomas Hinterwimmer",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 17,
+     "name": "Karim Howlader",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": 15,
+     "name": "Rafael Jorge",
+     "position": "Mittelfeld",
+     "einsaetze": 4
+    },
+    {
+     "nr": 4,
+     "name": "Kilian Kaiser",
+     "position": "Mittelfeld",
+     "einsaetze": 12
+    },
+    {
+     "nr": 11,
+     "name": "Fabian Kohlmann",
+     "position": "Mittelfeld",
+     "einsaetze": 5
+    },
+    {
+     "nr": 19,
+     "name": "Benedikt Kreischer",
+     "position": "Mittelfeld",
+     "einsaetze": 8
+    },
+    {
+     "nr": 6,
+     "name": "Philipp Maiberger",
+     "position": "Mittelfeld",
+     "einsaetze": 14
+    },
+    {
+     "nr": 25,
+     "name": "Elias Mehringer",
+     "position": "Mittelfeld",
+     "einsaetze": 10
+    },
+    {
+     "nr": 14,
+     "name": "Lino Oeder",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 7,
+     "name": "Carlos Prados",
+     "position": "Mittelfeld",
+     "einsaetze": 6
+    },
+    {
+     "nr": 21,
+     "name": "David Riederle",
+     "position": "Mittelfeld",
+     "einsaetze": 13
+    },
+    {
+     "nr": 30,
+     "name": "Florian Schmuckermeier",
+     "position": "Mittelfeld",
+     "einsaetze": 15
+    },
+    {
+     "nr": 20,
+     "name": "Sebastian Schubert",
+     "position": "Mittelfeld",
+     "einsaetze": 16
+    },
+    {
+     "nr": 29,
+     "name": "Valentin Bamberger",
+     "position": "Angriff",
+     "einsaetze": 12
+    },
+    {
+     "nr": "",
+     "name": "Julian Birkner",
+     "position": "Angriff",
+     "einsaetze": 1
+    },
+    {
+     "nr": 27,
+     "name": "Maximilian Birnbeck",
+     "position": "Angriff",
+     "einsaetze": 7
+    },
+    {
+     "nr": 9,
+     "name": "Lenny Gremm",
+     "position": "Angriff",
+     "einsaetze": 14
+    }
+   ]
+  },
+  {
+   "slug": "herren-ii",
+   "name": "Herren II",
+   "bereich": "Herren",
+   "kennung": "fc-langengeisling-m2",
+   "ligaSlug": "donau-isar-kreisklasse-4",
+   "liga": "Kreisklasse Donau/Isar 4",
+   "tabelle": [
+    {
+     "platz": 1,
+     "verein": "TuS Oberding",
+     "sp": 13,
+     "s": 9,
+     "u": 2,
+     "n": 2,
+     "tore": "28:19",
+     "diff": 9,
+     "pkt": 29,
+     "zone": "up1"
+    },
+    {
+     "platz": 2,
+     "verein": "Türk Gücü Erding",
+     "sp": 13,
+     "s": 8,
+     "u": 3,
+     "n": 2,
+     "tore": "37:13",
+     "diff": 24,
+     "pkt": 27,
+     "zone": "up2"
+    },
+    {
+     "platz": 3,
+     "verein": "SpVgg Neuching",
+     "sp": 13,
+     "s": 7,
+     "u": 3,
+     "n": 3,
+     "tore": "28:20",
+     "diff": 8,
+     "pkt": 24,
+     "zone": ""
+    },
+    {
+     "platz": 4,
+     "verein": "FC SF Eitting",
+     "sp": 13,
+     "s": 7,
+     "u": 2,
+     "n": 4,
+     "tore": "37:15",
+     "diff": 22,
+     "pkt": 23,
+     "zone": ""
+    },
+    {
+     "platz": 5,
+     "verein": "SV Eintracht 60 Berglern",
+     "sp": 13,
+     "s": 5,
+     "u": 7,
+     "n": 1,
+     "tore": "23:13",
+     "diff": 10,
+     "pkt": 22,
+     "zone": ""
+    },
+    {
+     "platz": 6,
+     "verein": "FC Langengeisling",
+     "sp": 13,
+     "s": 6,
+     "u": 3,
+     "n": 4,
+     "tore": "24:21",
+     "diff": 3,
+     "pkt": 21,
+     "zone": ""
+    },
+    {
+     "platz": 7,
+     "verein": "FC Herzogstadt",
+     "sp": 13,
+     "s": 5,
+     "u": 5,
+     "n": 3,
+     "tore": "31:17",
+     "diff": 14,
+     "pkt": 20,
+     "zone": ""
+    },
+    {
+     "platz": 8,
+     "verein": "SC Kirchasch",
+     "sp": 13,
+     "s": 6,
+     "u": 2,
+     "n": 5,
+     "tore": "27:27",
+     "diff": 0,
+     "pkt": 20,
+     "zone": ""
+    },
+    {
+     "platz": 9,
+     "verein": "TSV Aspis Taufkirchen",
+     "sp": 13,
+     "s": 5,
+     "u": 2,
+     "n": 6,
+     "tore": "41:34",
+     "diff": 7,
+     "pkt": 17,
+     "zone": ""
+    },
+    {
+     "platz": 10,
+     "verein": "TSV Dorfen",
+     "sp": 13,
+     "s": 4,
+     "u": 2,
+     "n": 7,
+     "tore": "20:22",
+     "diff": -2,
+     "pkt": 14,
+     "zone": ""
+    },
+    {
+     "platz": 11,
+     "verein": "SpVgg Eichenkofen",
+     "sp": 13,
+     "s": 4,
+     "u": 1,
+     "n": 8,
+     "tore": "28:37",
+     "diff": -9,
+     "pkt": 13,
+     "zone": "down1"
+    },
+    {
+     "platz": 12,
+     "verein": "FC Forstern",
+     "sp": 13,
+     "s": 3,
+     "u": 4,
+     "n": 6,
+     "tore": "17:26",
+     "diff": -9,
+     "pkt": 13,
+     "zone": "down1"
+    },
+    {
+     "platz": 13,
+     "verein": "TSV St. Wolfgang",
+     "sp": 13,
+     "s": 2,
+     "u": 4,
+     "n": 7,
+     "tore": "16:38",
+     "diff": -22,
+     "pkt": 10,
+     "zone": "down2"
+    },
+    {
+     "platz": 14,
+     "verein": "DJK Ottenhofen",
+     "sp": 13,
+     "s": 0,
+     "u": 0,
+     "n": 13,
+     "tore": "13:68",
+     "diff": -55,
+     "pkt": 0,
+     "zone": "down2"
+    }
+   ],
+   "eigen": {
+    "platz": 6,
+    "verein": "FC Langengeisling",
+    "sp": 13,
+    "s": 6,
+    "u": 3,
+    "n": 4,
+    "tore": "24:21",
+    "diff": 3,
+    "pkt": 21,
+    "zone": ""
+   },
+   "spiele": [
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14915252",
+     "datum": "2026-07-19T14:00:00+02:00",
+     "heim": "SV Neufraunhofen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Neufraunhofen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "1:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15195862",
+     "datum": "2026-07-24T18:30:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SC Kirchdorf 1971",
+     "heimspiel": true,
+     "gegner": "SC Kirchdorf 1971",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "1:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15102408",
+     "datum": "2026-08-02T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Hohenlinden",
+     "heimspiel": true,
+     "gegner": "SV Hohenlinden",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "2:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15102411",
+     "datum": "2026-08-09T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Moosburg",
+     "heimspiel": true,
+     "gegner": "FC Moosburg",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "11:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965156",
+     "datum": "2026-08-15T18:00:00+02:00",
+     "heim": "FC Forstern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Forstern",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965160",
+     "datum": "2026-08-22T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Neuching",
+     "heimspiel": true,
+     "gegner": "SpVgg Neuching",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "0:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965168",
+     "datum": "2026-08-30T15:00:00+02:00",
+     "heim": "FC SF Eitting",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC SF Eitting",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "3:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965174",
+     "datum": "2026-09-05T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SC Kirchasch",
+     "heimspiel": true,
+     "gegner": "SC Kirchasch",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "1:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965186",
+     "datum": "2026-09-12T16:00:00+02:00",
+     "heim": "TSV Dorfen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Dorfen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "2:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965188",
+     "datum": "2026-09-19T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Eichenkofen",
+     "heimspiel": true,
+     "gegner": "SpVgg Eichenkofen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "4:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965198",
+     "datum": "2026-09-26T14:00:00+02:00",
+     "heim": "TSV Aspis Taufkirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Aspis Taufkirchen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "2:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965202",
+     "datum": "2026-10-03T16:30:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Herzogstadt",
+     "heimspiel": true,
+     "gegner": "FC Herzogstadt",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "3:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965210",
+     "datum": "2026-10-11T15:00:00+02:00",
+     "heim": "SV Eintracht 60 Berglern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Eintracht 60 Berglern",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "0:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965216",
+     "datum": "2026-10-18T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV St. Wolfgang",
+     "heimspiel": true,
+     "gegner": "TSV St. Wolfgang",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "4:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965223",
+     "datum": "2026-10-25T15:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "Türk Gücü Erding",
+     "heimspiel": true,
+     "gegner": "Türk Gücü Erding",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "1:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965235",
+     "datum": "2026-10-31T14:30:00+01:00",
+     "heim": "DJK Ottenhofen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "DJK Ottenhofen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "2:5",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14965237",
+     "datum": "2026-11-08T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TuS Oberding",
+     "heimspiel": true,
+     "gegner": "TuS Oberding",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "0:0",
+     "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550853",
+     "datum": "2027-02-13T13:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Moosinning",
+     "heimspiel": true,
+     "gegner": "FC Moosinning",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550854",
+     "datum": "2027-02-20T16:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SC Eintracht Freising",
+     "heimspiel": true,
+     "gegner": "SC Eintracht Freising",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15550851",
+     "datum": "2027-02-21T15:00:00+01:00",
+     "heim": "FC Sportfreunde Schwaig",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Sportfreunde Schwaig",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965247",
+     "datum": "2027-03-07T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Forstern",
+     "heimspiel": true,
+     "gegner": "FC Forstern",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965251",
+     "datum": "2027-03-14T14:30:00+01:00",
+     "heim": "SpVgg Neuching",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Neuching",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965259",
+     "datum": "2027-03-20T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC SF Eitting",
+     "heimspiel": true,
+     "gegner": "FC SF Eitting",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965265",
+     "datum": "2027-03-27T14:30:00+01:00",
+     "heim": "SC Kirchasch",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SC Kirchasch",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965277",
+     "datum": "2027-04-03T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Dorfen",
+     "heimspiel": true,
+     "gegner": "TSV Dorfen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965279",
+     "datum": "2027-04-09T20:00:00+02:00",
+     "heim": "SpVgg Eichenkofen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Eichenkofen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965289",
+     "datum": "2027-04-17T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Aspis Taufkirchen",
+     "heimspiel": true,
+     "gegner": "TSV Aspis Taufkirchen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965293",
+     "datum": "2027-04-24T14:00:00+02:00",
+     "heim": "FC Herzogstadt",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Herzogstadt",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965301",
+     "datum": "2027-05-01T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Eintracht 60 Berglern",
+     "heimspiel": true,
+     "gegner": "SV Eintracht 60 Berglern",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965307",
+     "datum": "2027-05-09T15:00:00+02:00",
+     "heim": "TSV St. Wolfgang",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV St. Wolfgang",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965314",
+     "datum": "2027-05-15T15:00:00+02:00",
+     "heim": "Türk Gücü Erding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "Türk Gücü Erding",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965326",
+     "datum": "2027-05-22T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "DJK Ottenhofen",
+     "heimspiel": true,
+     "gegner": "DJK Ottenhofen",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14965328",
+     "datum": "2027-05-30T15:00:00+02:00",
+     "heim": "TuS Oberding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TuS Oberding",
+     "wettbewerb": "Kreisklasse Donau/Isar 4",
+     "ergebnis": "",
+     "gespielt": false
+    }
+   ],
+   "kader": [
+    {
+     "nr": 12,
+     "name": "Moritz Petermeier",
+     "position": "Tor",
+     "einsaetze": 8
+    },
+    {
+     "nr": "",
+     "name": "Ferdinand Waldhier",
+     "position": "Tor",
+     "einsaetze": 2
+    },
+    {
+     "nr": 4,
+     "name": "Jonas Hennig",
+     "position": "Abwehr",
+     "einsaetze": 5
+    },
+    {
+     "nr": "",
+     "name": "Maximilian Hintermaier",
+     "position": "Abwehr",
+     "einsaetze": 1
+    },
+    {
+     "nr": 7,
+     "name": "Daniel Hudler",
+     "position": "Abwehr",
+     "einsaetze": 8
+    },
+    {
+     "nr": "",
+     "name": "Samuel Ofori",
+     "position": "Abwehr",
+     "einsaetze": 2
+    },
+    {
+     "nr": 27,
+     "name": "Benedikt Schießl",
+     "position": "Abwehr",
+     "einsaetze": 12
+    },
+    {
+     "nr": "",
+     "name": "Kilian Stenzel",
+     "position": "Abwehr",
+     "einsaetze": 4
+    },
+    {
+     "nr": "",
+     "name": "Severin Stenzel",
+     "position": "Abwehr",
+     "einsaetze": 3
+    },
+    {
+     "nr": 8,
+     "name": "Jermaine Wilson",
+     "position": "Abwehr",
+     "einsaetze": 12
+    },
+    {
+     "nr": 19,
+     "name": "Fabian Aigner",
+     "position": "Mittelfeld",
+     "einsaetze": 11
+    },
+    {
+     "nr": 2,
+     "name": "Shaham Dingil",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": "",
+     "name": "Hannes Dornauer",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": 18,
+     "name": "Filip Göpel",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": 8,
+     "name": "Philipp Hellemann",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 6,
+     "name": "Thomas Hinterwimmer",
+     "position": "Mittelfeld",
+     "einsaetze": 11
+    },
+    {
+     "nr": "",
+     "name": "Karim Howlader",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": "",
+     "name": "Lukas Huber",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 10,
+     "name": "Jan Kern",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": "",
+     "name": "Fabian Kohlmann",
+     "position": "Mittelfeld",
+     "einsaetze": 4
+    },
+    {
+     "nr": 22,
+     "name": "Benedikt Kreischer",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": "",
+     "name": "Philipp Maiberger",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 16,
+     "name": "Markus Meel",
+     "position": "Mittelfeld",
+     "einsaetze": 5
+    },
+    {
+     "nr": "",
+     "name": "Elias Mehringer",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": 17,
+     "name": "Lino Oeder",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": "",
+     "name": "Carlos Prados",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": "",
+     "name": "David Riederle",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": 3,
+     "name": "Julian Birkner",
+     "position": "Angriff",
+     "einsaetze": 10
+    },
+    {
+     "nr": "",
+     "name": "Maximilian Birnbeck",
+     "position": "Angriff",
+     "einsaetze": 3
+    },
+    {
+     "nr": 5,
+     "name": "Ludwig Lerch",
+     "position": "Angriff",
+     "einsaetze": 4
+    },
+    {
+     "nr": 9,
+     "name": "Paul Maiberger",
+     "position": "Angriff",
+     "einsaetze": 8
+    }
+   ]
+  },
+  {
+   "slug": "herren-iii",
+   "name": "Herren III",
+   "bereich": "Herren",
+   "kennung": "fc-langengeisling-m3",
+   "ligaSlug": "donau-isar-b-klasse-5",
+   "liga": "B-Klasse 5 Donau/Isar",
+   "tabelle": [
+    {
+     "platz": 1,
+     "verein": "Türk Gücü Erding",
+     "sp": 13,
+     "s": 10,
+     "u": 2,
+     "n": 1,
+     "tore": "34:17",
+     "diff": 17,
+     "pkt": 32,
+     "zone": "up1"
+    },
+    {
+     "platz": 2,
+     "verein": "SV Eichenried",
+     "sp": 13,
+     "s": 9,
+     "u": 1,
+     "n": 3,
+     "tore": "44:22",
+     "diff": 22,
+     "pkt": 28,
+     "zone": "up1"
+    },
+    {
+     "platz": 3,
+     "verein": "FC Langengeisling",
+     "sp": 13,
+     "s": 9,
+     "u": 1,
+     "n": 3,
+     "tore": "51:32",
+     "diff": 19,
+     "pkt": 28,
+     "zone": ""
+    },
+    {
+     "platz": 4,
+     "verein": "BSG Taufkirchen",
+     "sp": 13,
+     "s": 8,
+     "u": 1,
+     "n": 4,
+     "tore": "40:22",
+     "diff": 18,
+     "pkt": 25,
+     "zone": ""
+    },
+    {
+     "platz": 5,
+     "verein": "TSV Aspis Taufkirchen",
+     "sp": 13,
+     "s": 8,
+     "u": 1,
+     "n": 4,
+     "tore": "39:28",
+     "diff": 11,
+     "pkt": 25,
+     "zone": ""
+    },
+    {
+     "platz": 6,
+     "verein": "Atletico Italia Erding",
+     "sp": 13,
+     "s": 6,
+     "u": 4,
+     "n": 3,
+     "tore": "48:37",
+     "diff": 11,
+     "pkt": 22,
+     "zone": ""
+    },
+    {
+     "platz": 7,
+     "verein": "FC Moosinning",
+     "sp": 13,
+     "s": 6,
+     "u": 3,
+     "n": 4,
+     "tore": "30:21",
+     "diff": 9,
+     "pkt": 21,
+     "zone": ""
+    },
+    {
+     "platz": 8,
+     "verein": "SV Buch am Buchrain",
+     "sp": 13,
+     "s": 5,
+     "u": 2,
+     "n": 6,
+     "tore": "31:32",
+     "diff": -1,
+     "pkt": 17,
+     "zone": ""
+    },
+    {
+     "platz": 9,
+     "verein": "TuS Oberding",
+     "sp": 13,
+     "s": 3,
+     "u": 5,
+     "n": 5,
+     "tore": "32:36",
+     "diff": -4,
+     "pkt": 14,
+     "zone": ""
+    },
+    {
+     "platz": 10,
+     "verein": "TSV St. Wolfgang",
+     "sp": 13,
+     "s": 4,
+     "u": 2,
+     "n": 7,
+     "tore": "22:34",
+     "diff": -12,
+     "pkt": 14,
+     "zone": ""
+    },
+    {
+     "platz": 11,
+     "verein": "Rot-Weiss Klettham-Erding",
+     "sp": 13,
+     "s": 3,
+     "u": 2,
+     "n": 8,
+     "tore": "14:29",
+     "diff": -15,
+     "pkt": 11,
+     "zone": ""
+    },
+    {
+     "platz": 12,
+     "verein": "FC Forstern",
+     "sp": 13,
+     "s": 3,
+     "u": 0,
+     "n": 10,
+     "tore": "26:38",
+     "diff": -12,
+     "pkt": 9,
+     "zone": ""
+    },
+    {
+     "platz": 13,
+     "verein": "SC Moosen/Vils",
+     "sp": 13,
+     "s": 2,
+     "u": 3,
+     "n": 8,
+     "tore": "16:44",
+     "diff": -28,
+     "pkt": 9,
+     "zone": "down2"
+    },
+    {
+     "platz": 14,
+     "verein": "SV Eintracht 60 Berglern",
+     "sp": 13,
+     "s": 1,
+     "u": 1,
+     "n": 11,
+     "tore": "14:49",
+     "diff": -35,
+     "pkt": 4,
+     "zone": "down2"
+    }
+   ],
+   "eigen": {
+    "platz": 3,
+    "verein": "FC Langengeisling",
+    "sp": 13,
+    "s": 9,
+    "u": 1,
+    "n": 3,
+    "tore": "51:32",
+    "diff": 19,
+    "pkt": 28,
+    "zone": ""
+   },
+   "spiele": [
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15105891",
+     "datum": "2026-07-18T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Eichenkofen",
+     "heimspiel": true,
+     "gegner": "SpVgg Eichenkofen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "2:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15105892",
+     "datum": "2026-08-02T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Hohenlinden",
+     "heimspiel": true,
+     "gegner": "SV Hohenlinden",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "2:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15105897",
+     "datum": "2026-08-09T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Moosburg",
+     "heimspiel": true,
+     "gegner": "FC Moosburg",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "5:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967361",
+     "datum": "2026-08-16T14:00:00+02:00",
+     "heim": "FC Forstern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Forstern",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "0:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967365",
+     "datum": "2026-08-21T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "Rot-Weiss Klettham-Erding",
+     "heimspiel": true,
+     "gegner": "Rot-Weiss Klettham-Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "1:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967373",
+     "datum": "2026-08-30T15:00:00+02:00",
+     "heim": "SV Buch am Buchrain",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Buch am Buchrain",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "2:5",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967379",
+     "datum": "2026-09-04T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "Atletico Italia Erding",
+     "heimspiel": true,
+     "gegner": "Atletico Italia Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "3:7",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967391",
+     "datum": "2026-09-11T18:00:00+02:00",
+     "heim": "BSG Taufkirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "BSG Taufkirchen",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "0:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967393",
+     "datum": "2026-09-18T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Moosinning",
+     "heimspiel": true,
+     "gegner": "FC Moosinning",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "3:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967403",
+     "datum": "2026-09-26T16:30:00+02:00",
+     "heim": "TSV Aspis Taufkirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Aspis Taufkirchen",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "3:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967407",
+     "datum": "2026-10-02T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SC Moosen/Vils",
+     "heimspiel": true,
+     "gegner": "SC Moosen/Vils",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "9:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967415",
+     "datum": "2026-10-11T13:00:00+02:00",
+     "heim": "SV Eintracht 60 Berglern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Eintracht 60 Berglern",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "4:6",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967421",
+     "datum": "2026-10-18T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV St. Wolfgang",
+     "heimspiel": true,
+     "gegner": "TSV St. Wolfgang",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "6:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967428",
+     "datum": "2026-10-25T13:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "Türk Gücü Erding",
+     "heimspiel": true,
+     "gegner": "Türk Gücü Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "1:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967440",
+     "datum": "2026-10-31T12:30:00+01:00",
+     "heim": "SV Eichenried",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Eichenried",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "6:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "14967442",
+     "datum": "2026-11-08T12:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TuS Oberding",
+     "heimspiel": true,
+     "gegner": "TuS Oberding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "7:1",
+     "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967452",
+     "datum": "2027-03-07T12:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Forstern",
+     "heimspiel": true,
+     "gegner": "FC Forstern",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967456",
+     "datum": "2027-03-12T19:00:00+01:00",
+     "heim": "Rot-Weiss Klettham-Erding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "Rot-Weiss Klettham-Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967464",
+     "datum": "2027-03-20T12:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Buch am Buchrain",
+     "heimspiel": true,
+     "gegner": "SV Buch am Buchrain",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967470",
+     "datum": "2027-03-27T15:30:00+01:00",
+     "heim": "Atletico Italia Erding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "Atletico Italia Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967482",
+     "datum": "2027-04-02T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "BSG Taufkirchen",
+     "heimspiel": true,
+     "gegner": "BSG Taufkirchen",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967484",
+     "datum": "2027-04-09T19:30:00+02:00",
+     "heim": "FC Moosinning",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Moosinning",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967494",
+     "datum": "2027-04-16T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Aspis Taufkirchen",
+     "heimspiel": true,
+     "gegner": "TSV Aspis Taufkirchen",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967498",
+     "datum": "2027-04-25T13:00:00+02:00",
+     "heim": "SC Moosen/Vils",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SC Moosen/Vils",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967506",
+     "datum": "2027-04-30T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Eintracht 60 Berglern",
+     "heimspiel": true,
+     "gegner": "SV Eintracht 60 Berglern",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967512",
+     "datum": "2027-05-09T13:00:00+02:00",
+     "heim": "TSV St. Wolfgang",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV St. Wolfgang",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967519",
+     "datum": "2027-05-15T13:00:00+02:00",
+     "heim": "Türk Gücü Erding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "Türk Gücü Erding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967531",
+     "datum": "2027-05-21T19:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Eichenried",
+     "heimspiel": true,
+     "gegner": "SV Eichenried",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "14967533",
+     "datum": "2027-05-30T13:00:00+02:00",
+     "heim": "TuS Oberding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TuS Oberding",
+     "wettbewerb": "B-Klasse 5 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    }
+   ],
+   "kader": [
+    {
+     "nr": 12,
+     "name": "Christian Bernhardt",
+     "position": "Tor",
+     "einsaetze": 5
+    },
+    {
+     "nr": "",
+     "name": "Johann Thalmeier",
+     "position": "Tor",
+     "einsaetze": 3
+    },
+    {
+     "nr": 1,
+     "name": "Maximilian Wiesheu",
+     "position": "Tor",
+     "einsaetze": 2
+    },
+    {
+     "nr": 4,
+     "name": "Julian Bloch",
+     "position": "Abwehr",
+     "einsaetze": 9
+    },
+    {
+     "nr": 22,
+     "name": "Maik Diederichs",
+     "position": "Abwehr",
+     "einsaetze": 5
+    },
+    {
+     "nr": 31,
+     "name": "Tobias Gaigl",
+     "position": "Abwehr",
+     "einsaetze": 12
+    },
+    {
+     "nr": "",
+     "name": "Serhat Günes",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": "",
+     "name": "Daniel Hudler",
+     "position": "Abwehr",
+     "einsaetze": 1
+    },
+    {
+     "nr": 32,
+     "name": "Benedikt Kraus",
+     "position": "Abwehr",
+     "einsaetze": 3
+    },
+    {
+     "nr": 7,
+     "name": "Maximilian Pichlmair",
+     "position": "Abwehr",
+     "einsaetze": 5
+    },
+    {
+     "nr": 13,
+     "name": "Maximilian Zipprich",
+     "position": "Abwehr",
+     "einsaetze": 9
+    },
+    {
+     "nr": 8,
+     "name": "Dejan Andrijasevic",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": 28,
+     "name": "Kain Camara",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 10,
+     "name": "Stefan Frey",
+     "position": "Mittelfeld",
+     "einsaetze": 5
+    },
+    {
+     "nr": 6,
+     "name": "Florian Gaigl",
+     "position": "Mittelfeld",
+     "einsaetze": 13
+    },
+    {
+     "nr": "",
+     "name": "Heja Günes",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": 17,
+     "name": "Mojeebullah Hamraz",
+     "position": "Mittelfeld",
+     "einsaetze": 10
+    },
+    {
+     "nr": "",
+     "name": "Lukas Huber",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": "",
+     "name": "Sven Karlitzky",
+     "position": "Mittelfeld",
+     "einsaetze": 6
+    },
+    {
+     "nr": "",
+     "name": "Markus Linz",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": 14,
+     "name": "Martin Linz",
+     "position": "Mittelfeld",
+     "einsaetze": 12
+    },
+    {
+     "nr": "",
+     "name": "Markus Meel",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": 33,
+     "name": "Jasmin Mujic",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": 25,
+     "name": "Alexis Ritsche",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": 18,
+     "name": "Moritz Wiesheu",
+     "position": "Mittelfeld",
+     "einsaetze": 13
+    },
+    {
+     "nr": 9,
+     "name": "Heiko Grundmann",
+     "position": "Angriff",
+     "einsaetze": 6
+    },
+    {
+     "nr": 30,
+     "name": "Maximilian Heigl",
+     "position": "Angriff",
+     "einsaetze": 5
+    },
+    {
+     "nr": 11,
+     "name": "Andreas Herrndier",
+     "position": "Angriff",
+     "einsaetze": 4
+    },
+    {
+     "nr": "",
+     "name": "Marc Ringler",
+     "position": "Angriff",
+     "einsaetze": 1
+    },
+    {
+     "nr": 20,
+     "name": "Steve Zimmermann",
+     "position": "Angriff",
+     "einsaetze": 12
+    }
+   ]
+  },
+  {
+   "slug": "damen-i",
+   "name": "Damen I",
+   "bereich": "Damen",
+   "kennung": "fc-langengeisling-w1",
+   "ligaSlug": "bezirksoberliga-oberbayern-frauen",
+   "liga": "Bezirksoberliga Oberbayern",
+   "tabelle": [
+    {
+     "platz": 1,
+     "verein": "SG TSV Aßling",
+     "sp": 9,
+     "s": 7,
+     "u": 2,
+     "n": 0,
+     "tore": "27:7",
+     "diff": 20,
+     "pkt": 23,
+     "zone": "up1"
+    },
+    {
+     "platz": 2,
+     "verein": "FC Langengeisling",
+     "sp": 9,
+     "s": 7,
+     "u": 0,
+     "n": 2,
+     "tore": "30:7",
+     "diff": 23,
+     "pkt": 21,
+     "zone": ""
+    },
+    {
+     "platz": 3,
+     "verein": "SV Saaldorf",
+     "sp": 10,
+     "s": 5,
+     "u": 4,
+     "n": 1,
+     "tore": "26:18",
+     "diff": 8,
+     "pkt": 19,
+     "zone": ""
+    },
+    {
+     "platz": 4,
+     "verein": "FC Forstern",
+     "sp": 9,
+     "s": 5,
+     "u": 1,
+     "n": 3,
+     "tore": "28:21",
+     "diff": 7,
+     "pkt": 16,
+     "zone": ""
+    },
+    {
+     "platz": 5,
+     "verein": "SV 1880 München",
+     "sp": 8,
+     "s": 4,
+     "u": 2,
+     "n": 2,
+     "tore": "19:19",
+     "diff": 0,
+     "pkt": 14,
+     "zone": ""
+    },
+    {
+     "platz": 6,
+     "verein": "FC Markt Schwaben",
+     "sp": 10,
+     "s": 4,
+     "u": 1,
+     "n": 5,
+     "tore": "23:19",
+     "diff": 4,
+     "pkt": 13,
+     "zone": ""
+    },
+    {
+     "platz": 7,
+     "verein": "TSV Gilching-Argelsried",
+     "sp": 10,
+     "s": 3,
+     "u": 3,
+     "n": 4,
+     "tore": "16:21",
+     "diff": -5,
+     "pkt": 12,
+     "zone": ""
+    },
+    {
+     "platz": 8,
+     "verein": "FC Oberau",
+     "sp": 10,
+     "s": 3,
+     "u": 0,
+     "n": 7,
+     "tore": "20:35",
+     "diff": -15,
+     "pkt": 9,
+     "zone": ""
+    },
+    {
+     "platz": 9,
+     "verein": "FC Stern München",
+     "sp": 10,
+     "s": 2,
+     "u": 1,
+     "n": 7,
+     "tore": "14:25",
+     "diff": -11,
+     "pkt": 7,
+     "zone": ""
+    },
+    {
+     "platz": 10,
+     "verein": "FFC 07 Bad Aibling",
+     "sp": 9,
+     "s": 2,
+     "u": 1,
+     "n": 6,
+     "tore": "12:26",
+     "diff": -14,
+     "pkt": 7,
+     "zone": "down2"
+    },
+    {
+     "platz": 11,
+     "verein": "SpVgg Röhrmoos-Großinzemoos",
+     "sp": 10,
+     "s": 2,
+     "u": 1,
+     "n": 7,
+     "tore": "12:29",
+     "diff": -17,
+     "pkt": 7,
+     "zone": "down2"
+    }
+   ],
+   "eigen": {
+    "platz": 2,
+    "verein": "FC Langengeisling",
+    "sp": 9,
+    "s": 7,
+    "u": 0,
+    "n": 2,
+    "tore": "30:7",
+    "diff": 23,
+    "pkt": 21,
+    "zone": ""
+   },
+   "spiele": [
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15024366",
+     "datum": "2026-07-22T19:00:00+02:00",
+     "heim": "FC Stern München",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Stern München",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "4:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15246808",
+     "datum": "2026-08-15T14:30:00+02:00",
+     "heim": "FC Ergolding",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Ergolding",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "1:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15246809",
+     "datum": "2026-08-22T14:00:00+02:00",
+     "heim": "TSV Gilching-Argelsried",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Gilching-Argelsried",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15246810",
+     "datum": "2026-08-23T13:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Loppenhausen",
+     "heimspiel": true,
+     "gegner": "FC Loppenhausen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "3:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15246807",
+     "datum": "2026-08-29T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Attenkirchen",
+     "heimspiel": true,
+     "gegner": "SpVgg Attenkirchen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15563241",
+     "datum": "2026-09-06T17:00:00+02:00",
+     "heim": "SV Geroldshausen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Geroldshausen",
+     "wettbewerb": "Kreispokal Donau/Isar",
+     "ergebnis": "2:4",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192583",
+     "datum": "2026-09-12T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Stern München",
+     "heimspiel": true,
+     "gegner": "FC Stern München",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "4:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192594",
+     "datum": "2026-09-26T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Oberau",
+     "heimspiel": true,
+     "gegner": "FC Oberau",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "6:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192599",
+     "datum": "2026-10-04T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Markt Schwaben",
+     "heimspiel": true,
+     "gegner": "FC Markt Schwaben",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "2:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192605",
+     "datum": "2026-10-11T15:00:00+02:00",
+     "heim": "FFC 07 Bad Aibling",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FFC 07 Bad Aibling",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192609",
+     "datum": "2026-10-17T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Saaldorf",
+     "heimspiel": true,
+     "gegner": "SV Saaldorf",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192616",
+     "datum": "2026-10-24T15:00:00+02:00",
+     "heim": "SG TSV Aßling",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SG TSV Aßling",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "3:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15563242",
+     "datum": "2026-10-31T13:00:00+01:00",
+     "heim": "SpVgg Attenkirchen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Attenkirchen",
+     "wettbewerb": "Kreispokal Donau/Isar",
+     "ergebnis": "3:5",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192619",
+     "datum": "2026-11-07T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Forstern",
+     "heimspiel": true,
+     "gegner": "FC Forstern",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "6:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192624",
+     "datum": "2026-11-14T12:30:00+01:00",
+     "heim": "SpVgg Röhrmoos-Großinzemoos",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Röhrmoos-Großinzemoos",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "0:6",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": true,
+     "fupaId": "15192629",
+     "datum": "2026-11-18T20:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV 1880 München",
+     "heimspiel": true,
+     "gegner": "SV 1880 München",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15192635",
+     "datum": "2026-11-29T13:00:00+01:00",
+     "heim": "TSV Gilching-Argelsried",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "TSV Gilching-Argelsried",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "2:1",
+     "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192638",
+     "datum": "2027-03-07T11:15:00+01:00",
+     "heim": "FC Stern München",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Stern München",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192649",
+     "datum": "2027-03-20T17:00:00+01:00",
+     "heim": "FC Oberau",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Oberau",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192654",
+     "datum": "2027-04-03T14:30:00+02:00",
+     "heim": "FC Markt Schwaben",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Markt Schwaben",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192660",
+     "datum": "2027-04-10T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FFC 07 Bad Aibling",
+     "heimspiel": true,
+     "gegner": "FFC 07 Bad Aibling",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192664",
+     "datum": "2027-04-17T14:00:00+02:00",
+     "heim": "SV Saaldorf",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Saaldorf",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192671",
+     "datum": "2027-04-24T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SG TSV Aßling",
+     "heimspiel": true,
+     "gegner": "SG TSV Aßling",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192674",
+     "datum": "2027-05-02T11:00:00+02:00",
+     "heim": "FC Forstern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Forstern",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192679",
+     "datum": "2027-05-08T18:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Röhrmoos-Großinzemoos",
+     "heimspiel": true,
+     "gegner": "SpVgg Röhrmoos-Großinzemoos",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192684",
+     "datum": "2027-05-12T20:00:00+02:00",
+     "heim": "SV 1880 München",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV 1880 München",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192690",
+     "datum": "2027-05-30T15:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Gilching-Argelsried",
+     "heimspiel": true,
+     "gegner": "TSV Gilching-Argelsried",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    }
+   ],
+   "kader": [
+    {
+     "nr": 1,
+     "name": "Wilma Rehm",
+     "position": "Tor",
+     "einsaetze": 7
+    },
+    {
+     "nr": 21,
+     "name": "Celine Siebrecht",
+     "position": "Tor",
+     "einsaetze": 1
+    },
+    {
+     "nr": 4,
+     "name": "Monika Bichlmaier",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": 17,
+     "name": "Anna Deischl",
+     "position": "Abwehr",
+     "einsaetze": 8
+    },
+    {
+     "nr": 16,
+     "name": "Michaela Eisen",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": 15,
+     "name": "Rebecca Hawkins",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": 2,
+     "name": "Marie Huber",
+     "position": "Abwehr",
+     "einsaetze": 7
+    },
+    {
+     "nr": 19,
+     "name": "Carina Sedlmeier",
+     "position": "Abwehr",
+     "einsaetze": 8
+    },
+    {
+     "nr": "",
+     "name": "Zofia von Carlowitz",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": 7,
+     "name": "Ronja Buttstedt",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": 10,
+     "name": "Julia John",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": 39,
+     "name": "Stefanie Karamatic",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": 6,
+     "name": "Lisa Mayer",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": 14,
+     "name": "Elina Rastl",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": "",
+     "name": "Carina Renner",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 7,
+     "name": "Theresa Widl",
+     "position": "Mittelfeld",
+     "einsaetze": 3
+    },
+    {
+     "nr": 5,
+     "name": "Christina Bauer",
+     "position": "Angriff",
+     "einsaetze": 5
+    },
+    {
+     "nr": 32,
+     "name": "Lina Biegel",
+     "position": "Angriff",
+     "einsaetze": 8
+    },
+    {
+     "nr": 12,
+     "name": "Maya Hauptmann",
+     "position": "Angriff",
+     "einsaetze": 7
+    },
+    {
+     "nr": 13,
+     "name": "Alexandra Kaufmann",
+     "position": "Angriff",
+     "einsaetze": 5
+    },
+    {
+     "nr": 9,
+     "name": "Nana-Serwaa Opoku",
+     "position": "Angriff",
+     "einsaetze": 6
+    }
+   ]
+  },
+  {
+   "slug": "damen-ii",
+   "name": "Damen II",
+   "bereich": "Damen",
+   "kennung": "fc-langengeisling-w2",
+   "ligaSlug": "frauen-kreisliga-04-donau-isar",
+   "liga": "Frauen Kreisliga 04 Donau/Isar",
+   "tabelle": [
+    {
+     "platz": 1,
+     "verein": "FC Ampertal Unterbruck",
+     "sp": 8,
+     "s": 7,
+     "u": 0,
+     "n": 1,
+     "tore": "32:9",
+     "diff": 23,
+     "pkt": 21,
+     "zone": "up1"
+    },
+    {
+     "platz": 2,
+     "verein": "FC Langengeisling",
+     "sp": 8,
+     "s": 5,
+     "u": 2,
+     "n": 1,
+     "tore": "15:8",
+     "diff": 7,
+     "pkt": 17,
+     "zone": ""
+    },
+    {
+     "platz": 3,
+     "verein": "SG Rohrbach / Geisenfeld",
+     "sp": 8,
+     "s": 4,
+     "u": 1,
+     "n": 3,
+     "tore": "16:16",
+     "diff": 0,
+     "pkt": 13,
+     "zone": ""
+    },
+    {
+     "platz": 4,
+     "verein": "SG Freising United",
+     "sp": 8,
+     "s": 3,
+     "u": 3,
+     "n": 2,
+     "tore": "16:21",
+     "diff": -5,
+     "pkt": 12,
+     "zone": ""
+    },
+    {
+     "platz": 5,
+     "verein": "SpVgg Wolfsbuch-Zell",
+     "sp": 8,
+     "s": 3,
+     "u": 1,
+     "n": 4,
+     "tore": "12:13",
+     "diff": -1,
+     "pkt": 10,
+     "zone": ""
+    },
+    {
+     "platz": 6,
+     "verein": "ST Scheyern",
+     "sp": 7,
+     "s": 2,
+     "u": 2,
+     "n": 3,
+     "tore": "16:17",
+     "diff": -1,
+     "pkt": 8,
+     "zone": ""
+    },
+    {
+     "platz": 7,
+     "verein": "SF Steinsdorf",
+     "sp": 8,
+     "s": 0,
+     "u": 6,
+     "n": 2,
+     "tore": "12:21",
+     "diff": -9,
+     "pkt": 6,
+     "zone": ""
+    },
+    {
+     "platz": 8,
+     "verein": "FC Moosburg",
+     "sp": 8,
+     "s": 1,
+     "u": 2,
+     "n": 5,
+     "tore": "14:20",
+     "diff": -6,
+     "pkt": 5,
+     "zone": ""
+    },
+    {
+     "platz": 9,
+     "verein": "SV Karlskron",
+     "sp": 7,
+     "s": 1,
+     "u": 1,
+     "n": 5,
+     "tore": "10:18",
+     "diff": -8,
+     "pkt": 4,
+     "zone": "down2"
+    },
+    {
+     "platz": 10,
+     "verein": "DJK Ingolstadt",
+     "sp": 0,
+     "s": 0,
+     "u": 0,
+     "n": 0,
+     "tore": "0:0",
+     "diff": 0,
+     "pkt": 0,
+     "zone": "down2"
+    }
+   ],
+   "eigen": {
+    "platz": 2,
+    "verein": "FC Langengeisling",
+    "sp": 8,
+    "s": 5,
+    "u": 2,
+    "n": 1,
+    "tore": "15:8",
+    "diff": 7,
+    "pkt": 17,
+    "zone": ""
+   },
+   "spiele": [
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119186",
+     "datum": "2026-09-12T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SG Rohrbach / Geisenfeld",
+     "heimspiel": true,
+     "gegner": "SG Rohrbach / Geisenfeld",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119192",
+     "datum": "2026-09-19T17:00:00+02:00",
+     "heim": "FC Moosburg",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Moosburg",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "2:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119193",
+     "datum": "2026-09-27T15:00:00+02:00",
+     "heim": "DJK Ingolstadt",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "DJK Ingolstadt",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "0:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119201",
+     "datum": "2026-10-04T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SpVgg Wolfsbuch-Zell",
+     "heimspiel": true,
+     "gegner": "SpVgg Wolfsbuch-Zell",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "2:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119204",
+     "datum": "2026-10-10T17:00:00+02:00",
+     "heim": "ST Scheyern",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "ST Scheyern",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "2:2",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119211",
+     "datum": "2026-10-17T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SF Steinsdorf",
+     "heimspiel": true,
+     "gegner": "SF Steinsdorf",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "1:0",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119216",
+     "datum": "2026-10-23T19:30:00+02:00",
+     "heim": "SV Karlskron",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SV Karlskron",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "0:3",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119221",
+     "datum": "2026-11-07T12:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SG Freising United",
+     "heimspiel": true,
+     "gegner": "SG Freising United",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "1:1",
+     "gespielt": true
+    },
+    {
+     "kommend": false,
+     "abgesagt": false,
+     "fupaId": "15119224",
+     "datum": "2026-11-13T19:30:00+01:00",
+     "heim": "FC Ampertal Unterbruck",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "FC Ampertal Unterbruck",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "1:2",
+     "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119231",
+     "datum": "2027-03-20T15:00:00+01:00",
+     "heim": "SG Rohrbach / Geisenfeld",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SG Rohrbach / Geisenfeld",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119237",
+     "datum": "2027-04-04T14:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Moosburg",
+     "heimspiel": true,
+     "gegner": "FC Moosburg",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119246",
+     "datum": "2027-04-17T15:30:00+02:00",
+     "heim": "SpVgg Wolfsbuch-Zell",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SpVgg Wolfsbuch-Zell",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119249",
+     "datum": "2027-04-24T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "ST Scheyern",
+     "heimspiel": true,
+     "gegner": "ST Scheyern",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119256",
+     "datum": "2027-05-01T16:00:00+02:00",
+     "heim": "SF Steinsdorf",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SF Steinsdorf",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119261",
+     "datum": "2027-05-08T16:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV Karlskron",
+     "heimspiel": true,
+     "gegner": "SV Karlskron",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119266",
+     "datum": "2027-05-15T17:00:00+02:00",
+     "heim": "SG Freising United",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "SG Freising United",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15119269",
+     "datum": "2027-05-29T17:00:00+02:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Ampertal Unterbruck",
+     "heimspiel": true,
+     "gegner": "FC Ampertal Unterbruck",
+     "wettbewerb": "Frauen Kreisliga 04 Donau/Isar",
+     "ergebnis": "",
+     "gespielt": false
+    }
+   ],
+   "kader": [
+    {
+     "nr": 21,
+     "name": "Celine Siebrecht",
+     "position": "Tor",
+     "einsaetze": 8
+    },
+    {
+     "nr": 1,
+     "name": "Janine Tauber",
+     "position": "Tor",
+     "einsaetze": 1
+    },
+    {
+     "nr": 4,
+     "name": "Magdalena Daimer",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": "",
+     "name": "Michaela Eisen",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": "",
+     "name": "Lena Gödert",
+     "position": "Abwehr",
+     "einsaetze": 2
+    },
+    {
+     "nr": "",
+     "name": "Marie Huber",
+     "position": "Abwehr",
+     "einsaetze": 1
+    },
+    {
+     "nr": 25,
+     "name": "Jennifer Kelp",
+     "position": "Abwehr",
+     "einsaetze": 8
+    },
+    {
+     "nr": 13,
+     "name": "Anna Kraus",
+     "position": "Abwehr",
+     "einsaetze": 4
+    },
+    {
+     "nr": 15,
+     "name": "Jessica Lux",
+     "position": "Abwehr",
+     "einsaetze": 6
+    },
+    {
+     "nr": 14,
+     "name": "Daniela Pfanzelt",
+     "position": "Abwehr",
+     "einsaetze": 2
+    },
+    {
+     "nr": "",
+     "name": "Lena Altmann",
+     "position": "Mittelfeld",
+     "einsaetze": 1
+    },
+    {
+     "nr": 8,
+     "name": "Zeynep Aydogan",
+     "position": "Mittelfeld",
+     "einsaetze": 4
+    },
+    {
+     "nr": 6,
+     "name": "Yasemin Burunc",
+     "position": "Mittelfeld",
+     "einsaetze": 8
+    },
+    {
+     "nr": 3,
+     "name": "Stephanie Karbaumer",
+     "position": "Mittelfeld",
+     "einsaetze": 7
+    },
+    {
+     "nr": "",
+     "name": "Michelle Pantoulier",
+     "position": "Mittelfeld",
+     "einsaetze": 2
+    },
+    {
+     "nr": "",
+     "name": "Elina Rastl",
+     "position": "Mittelfeld",
+     "einsaetze": 6
+    },
+    {
+     "nr": 10,
+     "name": "Milena Schulte",
+     "position": "Mittelfeld",
+     "einsaetze": 9
+    },
+    {
+     "nr": 32,
+     "name": "Leonie Schwabe",
+     "position": "Mittelfeld",
+     "einsaetze": 6
+    },
+    {
+     "nr": "",
+     "name": "Christina Bauer",
+     "position": "Angriff",
+     "einsaetze": 5
+    },
+    {
+     "nr": 9,
+     "name": "Nadja Hainzl",
+     "position": "Angriff",
+     "einsaetze": 6
+    },
+    {
+     "nr": 22,
+     "name": "Lena Müller",
+     "position": "Angriff",
+     "einsaetze": 4
+    },
+    {
+     "nr": 11,
+     "name": "Johanna Pointner",
+     "position": "Angriff",
+     "einsaetze": 6
+    }
+   ]
+  }
+ ]
+}

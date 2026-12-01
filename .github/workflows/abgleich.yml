@@ -1,0 +1,37 @@
+# Holt Spielplan, Ergebnisse, Tabellen und Kader von FuPa und legt sie als daten.json ab.
+# Die Website (fc-langengeisling.de) laedt daten.json direkt, ein Framer-Publish ist nicht noetig.
+name: Spieldaten abgleichen
+
+on:
+  schedule:
+    - cron: "15 4 * * *"          # taeglich gegen 5:15 / 6:15 Uhr deutscher Zeit
+    - cron: "0 13-22/2 * * 6,0"   # am Wochenende alle zwei Stunden (Spieltage)
+    - cron: "30 21 * * 1-5"       # unter der Woche abends (Nachholspiele, Pokal)
+  workflow_dispatch: {}            # Knopf "Run workflow" auf GitHub zum Sofort-Abgleich
+
+permissions:
+  contents: write
+
+concurrency:
+  group: abgleich
+  cancel-in-progress: false
+
+jobs:
+  abgleich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Daten von FuPa holen
+        run: python3 scripts/fupa_fetch.py .
+      - name: Speichern, falls sich etwas geaendert hat
+        run: |
+          git config user.name "FCL Spieldaten"
+          git config user.email "actions@users.noreply.github.com"
+          git add daten.json roh.json
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Spieldaten $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

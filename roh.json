@@ -1,6 +1,6 @@
 {
  "stand": "4. Dezember 2026",
- "abgerufen": "2026-12-04T06:19+01:00",
+ "abgerufen": "2026-12-04T23:25+01:00",
  "teams": [
   {
    "slug": "herren-i",
@@ -2953,7 +2953,7 @@
      "nr": 1,
      "name": "Wilma Rehm",
      "position": "Tor",
-     "einsaetze": 7
+     "einsaetze": 8
     },
     {
      "nr": 21,
@@ -2971,37 +2971,37 @@
      "nr": 17,
      "name": "Anna Deischl",
      "position": "Abwehr",
-     "einsaetze": 8
+     "einsaetze": 9
     },
     {
      "nr": 16,
      "name": "Michaela Eisen",
      "position": "Abwehr",
-     "einsaetze": 6
+     "einsaetze": 7
     },
     {
      "nr": 15,
      "name": "Rebecca Hawkins",
      "position": "Abwehr",
-     "einsaetze": 6
+     "einsaetze": 7
     },
     {
      "nr": 2,
      "name": "Marie Huber",
      "position": "Abwehr",
-     "einsaetze": 7
+     "einsaetze": 8
     },
     {
      "nr": 19,
      "name": "Carina Sedlmeier",
      "position": "Abwehr",
-     "einsaetze": 8
+     "einsaetze": 9
     },
     {
      "nr": "",
      "name": "Zofia von Carlowitz",
      "position": "Abwehr",
-     "einsaetze": 6
+     "einsaetze": 7
     },
     {
      "nr": 7,
@@ -3019,13 +3019,13 @@
      "nr": 39,
      "name": "Stefanie Karamatic",
      "position": "Mittelfeld",
-     "einsaetze": 7
+     "einsaetze": 8
     },
     {
      "nr": 6,
      "name": "Lisa Mayer",
      "position": "Mittelfeld",
-     "einsaetze": 7
+     "einsaetze": 8
     },
     {
      "nr": 14,
@@ -3037,31 +3037,31 @@
      "nr": "",
      "name": "Carina Renner",
      "position": "Mittelfeld",
-     "einsaetze": 1
+     "einsaetze": 2
     },
     {
      "nr": 7,
      "name": "Theresa Widl",
      "position": "Mittelfeld",
-     "einsaetze": 3
+     "einsaetze": 4
     },
     {
      "nr": 5,
      "name": "Christina Bauer",
      "position": "Angriff",
-     "einsaetze": 5
+     "einsaetze": 6
     },
     {
      "nr": 32,
      "name": "Lina Biegel",
      "position": "Angriff",
-     "einsaetze": 8
+     "einsaetze": 9
     },
     {
      "nr": 12,
      "name": "Maya Hauptmann",
      "position": "Angriff",
-     "einsaetze": 7
+     "einsaetze": 8
     },
     {
      "nr": 13,
@@ -3073,7 +3073,7 @@
      "nr": 9,
      "name": "Nana-Serwaa Opoku",
      "position": "Angriff",
-     "einsaetze": 6
+     "einsaetze": 7
     }
    ]
   },

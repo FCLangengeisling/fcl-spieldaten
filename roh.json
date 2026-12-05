@@ -1,6 +1,6 @@
 {
  "stand": "5. Dezember 2026",
- "abgerufen": "2026-12-05T16:38+01:00",
+ "abgerufen": "2026-12-05T18:40+01:00",
  "teams": [
   {
    "slug": "herren-i",
@@ -2816,6 +2816,19 @@
      "wettbewerb": "Bezirksoberliga Oberbayern",
      "ergebnis": "2:1",
      "gespielt": true
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15591995",
+     "datum": "2027-02-28T16:30:00+01:00",
+     "heim": "BCF Wolfratshausen",
+     "gast": "FC Langengeisling",
+     "heimspiel": false,
+     "gegner": "BCF Wolfratshausen",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
     },
     {
      "kommend": true,

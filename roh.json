@@ -1,6 +1,6 @@
 {
  "stand": "16. Dezember 2026",
- "abgerufen": "2026-12-16T05:49+01:00",
+ "abgerufen": "2026-12-16T23:09+01:00",
  "teams": [
   {
    "slug": "herren-i",
@@ -2632,8 +2632,8 @@
      "heimspiel": false,
      "gegner": "TSV Gilching-Argelsried",
      "wettbewerb": "Testspiel",
-     "ergebnis": "",
-     "gespielt": false
+     "ergebnis": "2:6",
+     "gespielt": true
     },
     {
      "kommend": false,
@@ -2793,19 +2793,6 @@
     },
     {
      "kommend": false,
-     "abgesagt": true,
-     "fupaId": "15192629",
-     "datum": "2026-11-18T20:00:00+01:00",
-     "heim": "FC Langengeisling",
-     "gast": "SV 1880 München",
-     "heimspiel": true,
-     "gegner": "SV 1880 München",
-     "wettbewerb": "Bezirksoberliga Oberbayern",
-     "ergebnis": "",
-     "gespielt": false
-    },
-    {
-     "kommend": false,
      "abgesagt": false,
      "fupaId": "15192635",
      "datum": "2026-11-29T13:00:00+01:00",
@@ -2839,6 +2826,19 @@
      "gast": "FC Langengeisling",
      "heimspiel": false,
      "gegner": "FC Stern München",
+     "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15192629",
+     "datum": "2027-03-10T20:00:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "SV 1880 München",
+     "heimspiel": true,
+     "gegner": "SV 1880 München",
      "wettbewerb": "Bezirksoberliga Oberbayern",
      "ergebnis": "",
      "gespielt": false

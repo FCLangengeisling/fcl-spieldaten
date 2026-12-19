@@ -1,6 +1,6 @@
 {
  "stand": "19. Dezember 2026",
- "abgerufen": "2026-12-19T18:20+01:00",
+ "abgerufen": "2026-12-19T20:27+01:00",
  "teams": [
   {
    "slug": "herren-i",
@@ -2658,8 +2658,8 @@
      "heimspiel": true,
      "gegner": "SpVgg Attenkirchen",
      "wettbewerb": "Testspiel",
-     "ergebnis": "",
-     "gespielt": false
+     "ergebnis": "5:1",
+     "gespielt": true
     },
     {
      "kommend": false,
@@ -2807,6 +2807,32 @@
     {
      "kommend": true,
      "abgesagt": false,
+     "fupaId": "15611200",
+     "datum": "2027-02-13T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Eching",
+     "heimspiel": true,
+     "gegner": "TSV Eching",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15611201",
+     "datum": "2027-02-20T11:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "FC Bergheim/RB Salzburg",
+     "heimspiel": true,
+     "gegner": "FC Bergheim/RB Salzburg",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
      "fupaId": "15591995",
      "datum": "2027-02-28T16:30:00+01:00",
      "heim": "BCF Wolfratshausen",
@@ -2840,6 +2866,19 @@
      "heimspiel": true,
      "gegner": "SV 1880 München",
      "wettbewerb": "Bezirksoberliga Oberbayern",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15611203",
+     "datum": "2027-03-13T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Sielenbach",
+     "heimspiel": true,
+     "gegner": "TSV Sielenbach",
+     "wettbewerb": "Testspiel",
      "ergebnis": "",
      "gespielt": false
     },

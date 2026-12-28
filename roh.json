@@ -1,6 +1,6 @@
 {
  "stand": "28. Dezember 2026",
- "abgerufen": "2026-12-28T06:12+01:00",
+ "abgerufen": "2026-12-28T23:09+01:00",
  "teams": [
   {
    "slug": "herren-i",
@@ -1296,6 +1296,19 @@
     {
      "kommend": true,
      "abgesagt": false,
+     "fupaId": "15625472",
+     "datum": "2027-02-06T13:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "VfB Hallbergmoos-Goldach",
+     "heimspiel": true,
+     "gegner": "VfB Hallbergmoos-Goldach",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
      "fupaId": "15550853",
      "datum": "2027-02-13T13:00:00+01:00",
      "heim": "FC Langengeisling",
@@ -1328,6 +1341,19 @@
      "gast": "FC Langengeisling",
      "heimspiel": false,
      "gegner": "FC Sportfreunde Schwaig",
+     "wettbewerb": "Testspiel",
+     "ergebnis": "",
+     "gespielt": false
+    },
+    {
+     "kommend": true,
+     "abgesagt": false,
+     "fupaId": "15625473",
+     "datum": "2027-02-28T14:30:00+01:00",
+     "heim": "FC Langengeisling",
+     "gast": "TSV Moosburg Neustadt",
+     "heimspiel": true,
+     "gegner": "TSV Moosburg Neustadt",
      "wettbewerb": "Testspiel",
      "ergebnis": "",
      "gespielt": false
